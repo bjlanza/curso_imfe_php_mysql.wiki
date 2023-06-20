@@ -9,6 +9,7 @@
 
 - [Manual](https://www.php.net/manual/es/)
 - [Referencia del Lenguaje](https://www.php.net/manual/es/langref.php)
+- [Wikipedia](https://es.wikipedia.org/wiki/PHP)
 
 ## Roadmaps
 
@@ -26,7 +27,9 @@
 #### XAMPP
 
 - [Descargar Xampp](https://sourceforge.net/projects/xampp/)
-- [Tutorial Instalación Xampp](https://www.ionos.es/digitalguide/servidores/herramientas/instala-tu-servidor-local-xampp-en-unos-pocos-pasos/)
+- [Tutorial Instalación Xampp](https://www.ionos.es/digitalguide/servidores/herramientas/instala-tu-servidor-local-xampp-en-unos-pocos-pasos/)  
+![image](https://github.com/bjlanza/php_mysql/assets/4384524/309d9147-8c41-4003-9e36-5b39e24255d7)
+
 
 #### WAMP
 
@@ -34,6 +37,9 @@
 
 ![image](https://github.com/bjlanza/php_mysql/assets/4384524/4fafd838-0351-4d22-9a22-b306e701bea0)
 
+### Laragon
+
+- [Descargar Laragon](https://laragon.org/download/)
 
 ## IDEs
 
