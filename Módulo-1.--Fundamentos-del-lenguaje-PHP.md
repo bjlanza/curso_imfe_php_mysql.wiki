@@ -1,12 +1,27 @@
 # Fundamentos del lenguaje PHP
 
-## Herramientas
+## Cheatsheet
+
+- [QuickRef](https://quickref.me/php)
+- [Front Line PHP](https://front-line-php.com/cheat-sheet)
+
+## Referencias Básicas
+
+- [Manual](https://www.php.net/manual/es/)
+- [Referencia del Lenguaje](https://www.php.net/manual/es/langref.php)
+
+## Roadmaps
+
+- [https://infinite.education/skillset/PHP_Developer](https://infinite.education/skillset/PHP_Developer)
+
+
+## Herramientas - Tools of the Trade
 
 ### Sandbox
 
 [OnlinePHP](https://onlinephp.io/)
 
-### Servidores
+### Entornos de desarrollo local
 
 #### XAMPP
 
@@ -16,6 +31,9 @@
 #### WAMP
 
 - [Descargar WAMP](https://sourceforge.net/projects/wampserver/)
+
+![image](https://github.com/bjlanza/php_mysql/assets/4384524/4fafd838-0351-4d22-9a22-b306e701bea0)
+
 
 ## IDEs
 
@@ -54,9 +72,16 @@ echo "!Hola Mundo!";
 ?>
 ```
 
+
 ``` php
 <?php
 $txt = "PHP";
 echo "I love $txt!";
 ?>
 ```
+
+## Repositorios
+
+- [https://github.com/odan/learn-php](https://github.com/odan/learn-php)
+- [https://github.com/ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
+- [https://github.com/uhub/awesome-php](https://github.com/uhub/awesome-php)
