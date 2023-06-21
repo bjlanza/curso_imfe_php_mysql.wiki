@@ -79,11 +79,23 @@ echo "!Hola Mundo!";
 ```
 
 
-``` php
+``` html
 <?php
 $txt = "PHP";
 echo "I love $txt!";
 ?>
+```
+
+``` php
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo "¡ Mi Primer Script PHP !";
+?>
+
+</body>
 ```
 
 ## Repositorios
