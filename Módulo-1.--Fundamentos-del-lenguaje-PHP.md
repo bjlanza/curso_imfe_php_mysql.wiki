@@ -71,6 +71,7 @@ phpinfo();
 ```
 
 ### Hola mundo
+
 ``` php
 <?php
 // Imprimir el mensaje "!Hola Mundo!"
@@ -78,15 +79,18 @@ echo "!Hola Mundo!";
 ?>
 ```
 
+### Uso de una Variable
 
-``` html
+``` php
 <?php
 $txt = "PHP";
 echo "I love $txt!";
 ?>
 ```
 
-``` php
+### Documento HMTL
+
+``` html
 <!DOCTYPE html>
 <html>
 <body>
