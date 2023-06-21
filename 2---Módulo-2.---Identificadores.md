@@ -1,5 +1,42 @@
 # Módulo 2
 
+## Guía de estilo del código
+
+La comunidad PHP es grande y diversa, compuesta por innumerables bibliotecas, frameworks y componentes. Es habitual que los desarrolladores de PHP seleccionen varios de ellos y los combinen en un único proyecto. Es importante que el código PHP se adhiera (tanto como sea posible) a un estilo de código común para facilitar a los desarrolladores la mezcla y combinación de varias bibliotecas para sus proyectos.  
+
+El [Grupo de Interoperabilidad del Framework](https://www.php-fig.org/) ha propuesto y aprobado una serie de recomendaciones de estilo. No todas ellas están relacionadas con el estilo del código, pero las que sí lo están son PSR-1, PSR-12, PSR-4 y PER Coding Style. Estas recomendaciones no son más que un conjunto de reglas que muchos proyectos como Drupal, Zend, Symfony, Laravel, CakePHP, phpBB, AWS SDK, FuelPHP, Lithium, etc. están adoptando. Puedes utilizarlos para tus propios proyectos, o seguir utilizando tu propio estilo personal.  
+
+Idealmente, se debería escribir código PHP que se adhiera a un estándar conocido. Esto podría ser cualquier combinación de PSRs, o uno de los estándares de codificación hechos por PEAR o Zend. Esto significa que otros desarrolladores pueden leer y trabajar fácilmente con su código, y las aplicaciones que implementan los componentes pueden tener consistencia incluso cuando se trabaja con gran cantidad de código de terceros.  
+
+- [Leer sobre PSR-1](https://www.php-fig.org/psr/psr-1/)
+- [Leer sobre PSR-12](https://www.php-fig.org/psr/psr-12/)
+- [Leer sobre PSR-4](https://www.php-fig.org/psr/psr-4/)
+- [Leer sobre PER Coding Style](https://www.php-fig.org/per/coding-style/)
+- [Leer sobre PEAR Coding Standards](https://pear.php.net/manual/en/standards.php)
+- [Leer sobreSymfony Coding Standards](https://symfony.com/doc/current/contributing/code/standards.html)
+
+## Variables
+
+- Cualquier variable declarada en PHP debe comenzar con un signo de dólar ($), seguido del nombre de la variable.
+Una variable puede tener nombres largos descriptivos (como $factorial, $num_impares) o nombres cortos (como $n o $f o $x)
+- Un nombre de variable sólo puede contener caracteres alfanuméricos y guiones bajos (es decir, 'a-z', 'A-Z', '0-9, y '_') en su nombre. Tampoco puede empezar por un número.
+- Una constante se utiliza como variable para un valor simple que no puede modificarse. También distingue entre mayúsculas y minúsculas.
+- La asignación de variables se realiza con el operador de asignación, "igual a (=)". Los nombres de las variables están a la izquierda de igual y la expresión o valores están a la derecha del operador de asignación '='.
+- Hay que tener en cuenta que los nombres de las variables en PHP deben empezar con una letra o guión bajo y sin números.
+- PHP es un lenguaje de tipado débil, y no se requiere declarar los tipos de datos de las variables, sino que PHP lo asume automáticamente analizando los valores. Lo mismo ocurre durante la conversión. No se declaran las variables antes de usarlas. PHP convierte automáticamente los tipos de un tipo a otro siempre que se requiera.
+- Las variables PHP distinguen entre mayúsculas y minúsculas, es decir, $suma y $SUMA son tratadas de forma diferente.
+
+### Sensibilidad a mayúsculas y minúsculas
+
+Las variables se pueden nombrar con guiones bajos o con mayúsculas y minúsculas, pero hay que tener en cuenta que los nombres de las variables son sensibles a mayúsculas y minúsculas, lo que significa que una variable llamada $nombre es diferente de $Nombre. Estas dos variables con caracteres diferentes pueden contener cada una un valor único.  
+
+Es muy recomendable seguir una práctica estándar al nombrar las variables. Generalmente se usan todas las letras minúsculas con guiones bajos como $my_name, pero es estándar en la industria el uso de camel case como $myName. Por coherencia, es mejor mantener a lo largo del desarrollo la decisión tomada.  
+
+### Tipado Débil
+
+- [Dev.To - Tipos de Tipado en Programación](https://dev.to/leolas95/tipado-estatico-y-dinamico-tipado-fuerte-y-debil-133n)
+- [Parzibyte - Diferencias Tipado Débil - Tipado Fuerte](https://parzibyte.me/blog/2017/10/13/tipado-debil-tipado-fuerte-diferencias-explicacion/)
+
 ## Identificadores
 
 ### Reglas a la hora de definir identificadores
