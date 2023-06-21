@@ -52,6 +52,7 @@
 - [Visual Studio](https://code.visualstudio.com/)
   - [Ext PHP DevSense](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)
   - [Spanish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)
+  - [Temas de Colores](https://devblogs.microsoft.com/visualstudio/custom-themes/)
 ## Intro PHP
 
 ### ¿Etiqueta de cierre (?>) en archivos PHP?
