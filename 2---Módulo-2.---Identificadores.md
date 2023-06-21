@@ -17,6 +17,12 @@ Idealmente, se debería escribir código PHP que se adhiera a un estándar conoc
 
 ## Variables
 
+- [Manual PHP - Variables](https://www.php.net/manual/es/language.variables.basics.php)  
+
+Las variables en un programa se utilizan para almacenar algunos valores o datos que pueden ser utilizados posteriormente en un programa. Las variables son también como contenedores que almacenan valores de caracteres, valores numéricos, direcciones de memoria y cadenas. PHP tiene su propia forma de declarar y almacenar variables.  
+ 
+Hay algunas reglas, que necesitan ser seguidas y hechos que necesitan ser tenidos en mente mientras se trata con variables en PHP:  
+
 - Cualquier variable declarada en PHP debe comenzar con un signo de dólar ($), seguido del nombre de la variable.
 Una variable puede tener nombres largos descriptivos (como $factorial, $num_impares) o nombres cortos (como $n o $f o $x)
 - Un nombre de variable sólo puede contener caracteres alfanuméricos y guiones bajos (es decir, 'a-z', 'A-Z', '0-9, y '_') en su nombre. Tampoco puede empezar por un número.
@@ -36,6 +42,17 @@ Es muy recomendable seguir una práctica estándar al nombrar las variables. Gen
 
 - [Dev.To - Tipos de Tipado en Programación](https://dev.to/leolas95/tipado-estatico-y-dinamico-tipado-fuerte-y-debil-133n)
 - [Parzibyte - Diferencias Tipado Débil - Tipado Fuerte](https://parzibyte.me/blog/2017/10/13/tipado-debil-tipado-fuerte-diferencias-explicacion/)
+
+### Tipos de Datos
+Aquí hay una lista de todos los tipos de datos disponibles y ejemplos al crear variables en PHP:  
+
+- **bool:** valores booleanos, que devuelven verdadero o falso.
+- **int:** números enteros sin decimales.
+- **float:** números de punto flotante que contienen decimales.
+- **string:** cadenas de texto que contienen caracteres alfanuméricos.
+- **array:** nodos de datos asignados con índices, o posiciones dentro del array contenido.
+- **object:** datos que contienen pares clave/valor.
+- **null:** sin valor asignado
 
 ## Identificadores
 
@@ -57,7 +74,7 @@ esteEsCamelCase
 laCiudadDeMalagaEsMaravillosa
 ```
 
-Ejemplos inválidos s0on:
+Ejemplos inválidos son:
 
 ```php
 Este es un identificador // contiene espacios
