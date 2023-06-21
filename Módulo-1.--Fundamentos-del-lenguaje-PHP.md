@@ -35,6 +35,14 @@
 - [Tutorial Instalación Xampp](https://www.ionos.es/digitalguide/servidores/herramientas/instala-tu-servidor-local-xampp-en-unos-pocos-pasos/)  
 ![image](https://github.com/bjlanza/php_mysql/assets/4384524/309d9147-8c41-4003-9e36-5b39e24255d7)
 
+##### Cambiar Puerto 
+
+Abre el Panel de Control de XAMPP y detén el servicio de Apache si está en ejecución.  
+Haz clic en el botón “Config” junto al módulo de Apache y selecciona “httpd.conf” en el menú desplegable para abrir el archivo de configuración de Apache en un editor de texto.  
+Busca la línea que dice “Listen 80” y cámbiala por “Listen [nuevo número de puerto]”. Por ejemplo, si quieres cambiar el puerto a 8080, cambia la línea por “Listen 8080”.  
+Guarda los cambios en el archivo y cierra el editor de texto.  
+Vuelve al Panel de Control de XAMPP y reinicia el servicio de Apache.  
+Una vez que hayas cambiado el puerto utilizado por Apache en XAMPP, deberás utilizar el nuevo número de puerto al acceder a tu sitio web localmente. Por ejemplo, si cambiaste el puerto a 8080, deberás escribir `http://localhost:8080` en la barra de direcciones de tu navegador web para acceder a tu sitio web.  
 
 #### WAMP
 
