@@ -74,7 +74,13 @@ Puede que necesites también hacerlo con el fichero **“httpd-ssl.conf”** y e
   Access violation at address 0065B2AE in module 'xampp-controle.exe'.
   Read of address 00000042.`  
 
-Antes de ejecutar XAMPP, ir a la carpeta `C:\xampp`, buscar el programa `xampp-control.exe`, click boton derecho, ir a Propiedades, ir a la pestaña de `Compatibilidad`, y marcar la opción ** Ejecutar como Administrador** Aplicar. 
+Antes de ejecutar XAMPP, ir a la carpeta `C:\xampp`, buscar el programa `xampp-control.exe`, click boton derecho, ir a Propiedades, ir a la pestaña de `Compatibilidad`, y marcar la opción ** Ejecutar como Administrador** Aplicar.  
+
+[YouTube - Video Explicativo Ejecutar como Administrador XAMPP Panel de Control](https://www.youtube.com/watch?v=kH_BxxwVZkI)
+
+##### HtDocs en MacOS
+
+- [https://stackoverflow.com/questions/45518021/where-to-find-htdocs-in-xampp-mac](https://stackoverflow.com/questions/45518021/where-to-find-htdocs-in-xampp-mac)
 
 #### WAMP
 
@@ -86,6 +92,20 @@ Antes de ejecutar XAMPP, ir a la carpeta `C:\xampp`, buscar el programa `xampp-c
 
 - [Descargar Laragon](https://laragon.org/download/)
 - [Guía Instalación Laragon Windows (Inglés)](https://medium.com/@arunov/how-to-install-laragon-on-windows-a-step-by-step-guide-e24d5b4f9138)
+
+Compruebar que se ha instalado **phpMyAdmin** yendo a `Menu/Tools/Quick Add/phpMyAdmin`.  
+
+También puede descomprimir **phpMyAdmin** en la ruta `laragon\etc\apps\phpMyAdmin`.  
+
+#### Artículos Lagaron
+
+- [https://pravnkay.medium.com/how-i-develop-locally-laragon-7080c2b134e2](https://pravnkay.medium.com/how-i-develop-locally-laragon-7080c2b134e2)
+- [https://youngmayor.medium.com/getting-started-with-php-mysql-and-laragon-9ad5e38b8ba3](https://youngmayor.medium.com/getting-started-with-php-mysql-and-laragon-9ad5e38b8ba3)
+- [https://laragon.org/docs/easy-to-use.html](https://laragon.org/docs/easy-to-use.html)
+- [https://medium.com/ariel-mejia-dev/laragon-setup-series-part-6-add-nodejs-and-yarn-c364e4dae94a](https://medium.com/ariel-mejia-dev/laragon-setup-series-part-6-add-nodejs-and-yarn-c364e4dae94a)
+- [https://rajkhaan.medium.com/laragon-the-best-alternative-of-the-xampp-server-b0444720b8b6](https://rajkhaan.medium.com/laragon-the-best-alternative-of-the-xampp-server-b0444720b8b6)
+- [https://medium.com/@Positive.Zahid/change-edit-create-virtualhost-for-any-folder-on-laragon-b7a5fd116406](https://medium.com/@Positive.Zahid/change-edit-create-virtualhost-for-any-folder-on-laragon-b7a5fd116406)
+- [https://medium.com/@omobadesanya/installing-and-getting-laravel-working-on-windows-in-few-steps-using-laragon-ad74da0d1e37](https://medium.com/@omobadesanya/installing-and-getting-laravel-working-on-windows-in-few-steps-using-laragon-ad74da0d1e37)
 
 
 ## IDEs
