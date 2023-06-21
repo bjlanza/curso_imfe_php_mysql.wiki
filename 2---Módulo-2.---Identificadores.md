@@ -15,6 +15,27 @@ Idealmente, se debería escribir código PHP que se adhiera a un estándar conoc
 - [Leer sobre PEAR Coding Standards](https://pear.php.net/manual/en/standards.php)
 - [Leer sobreSymfony Coding Standards](https://symfony.com/doc/current/contributing/code/standards.html)
 
+Los comentarios en php son muy similar a los comentarios en C, C++ y Perl. Permite comentarios de una sola línea (de dos formas) y comentarios multilineas.
+
+Los comentarios son escrituras fueras de la programación, lo que significa que el intérprete de PHP no ejecuta nada sobre esas líneas, las cuales tienen como única utilidad especificar al programador en turno ciertas instrucciones, anotaciones o notas mentales de quien hizo el código.
+
+Las etiquetas para comentarios en php son: "//", "#", /*....*/  
+Ejemplo:
+
+```php
+<?php
+
+//Comentario de una linea, la siguiente linea es interpretada como código de programación
+echo 'Linea de código';
+#Comentario de una linea, tiene la misma utilidad que "//".
+echo 'Linea de código';
+/* Comentario multilínea
+es capaz de abarcar muchas líneas,
+posee una etiqueta de apertura y otra de cierre */
+echo 'Linea de código';
+
+```
+
 ## Variables
 
 - [Manual PHP - Variables](https://www.php.net/manual/es/language.variables.basics.php)  
@@ -80,4 +101,27 @@ Ejemplos inválidos son:
 Este es un identificador // contiene espacios
 123_Identificador_inválido // empieza con números
 PHP_VERSION // éste es inválido ya que **YA** existe (es una constante pre-definida)
+```
+
+## Code
+
+``` html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Curso PHP MySQL - 1</title>
+</head>
+<body>
+<h1>Hola Mundo</h1>
+<!--Echo HTML tags-->
+
+<?php
+echo "¡ Hola Mundo PHP !";
+?>
+</body>
+</html>
 ```
