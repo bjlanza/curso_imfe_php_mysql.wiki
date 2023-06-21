@@ -107,6 +107,8 @@ echo "¡ Mi Primer Script PHP !";
 ?>
 
 </body>
+</html>
+
 ```
 
 ## Repositorios
