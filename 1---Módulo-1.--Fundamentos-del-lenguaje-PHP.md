@@ -38,11 +38,43 @@
 ##### Cambiar Puerto 
 
 Abre el Panel de Control de XAMPP y detén el servicio de Apache si está en ejecución.  
-Haz clic en el botón “Config” junto al módulo de Apache y selecciona “httpd.conf” en el menú desplegable para abrir el archivo de configuración de Apache en un editor de texto.  
-Busca la línea que dice “Listen 80” y cámbiala por “Listen [nuevo número de puerto]”. Por ejemplo, si quieres cambiar el puerto a 8080, cambia la línea por “Listen 8080”.  
+Haz clic en el botón **“Config”** junto al módulo de Apache y selecciona **“httpd.conf”** en el menú desplegable para abrir el archivo de configuración de Apache en un editor de texto.  
+
+![image](https://github.com/bjlanza/php_mysql/assets/4384524/b90658da-311f-431d-ad56-388334c12a17)
+
+
+Busca la línea que dice **“Listen 80”** y cámbiala por “Listen [nuevo número de puerto]”. Por ejemplo, si quieres cambiar el puerto a 8080, cambia la línea por “Listen 8080”.  
+
+``` console
+#
+# Listen: Allows you to bind Apache to specific IP addresses and/or
+# ports, instead of the default. See also the <VirtualHost>
+# directive.
+#
+# Change this to Listen on specific IP addresses as shown below to 
+# prevent Apache from glomming onto all bound IP addresses.
+#
+#Listen 12.34.56.78:80
+Listen 8080
+```
+
 Guarda los cambios en el archivo y cierra el editor de texto.  
 Vuelve al Panel de Control de XAMPP y reinicia el servicio de Apache.  
-Una vez que hayas cambiado el puerto utilizado por Apache en XAMPP, deberás utilizar el nuevo número de puerto al acceder a tu sitio web localmente. Por ejemplo, si cambiaste el puerto a 8080, deberás escribir `http://localhost:8080` en la barra de direcciones de tu navegador web para acceder a tu sitio web.  
+Una vez que hayas cambiado el puerto utilizado por Apache en XAMPP, deberás utilizar el nuevo número de puerto al acceder a tu sitio web localmente.  
+
+![image](https://github.com/bjlanza/php_mysql/assets/4384524/74fcfcff-5908-4d26-bbba-d1dd83bc2d0e)
+
+Por ejemplo, si cambiaste el puerto a 8080, deberás escribir `http://localhost:8080` en la barra de direcciones de tu navegador web para acceder a tu sitio web.  
+
+Puede que necesites también hacerlo con el fichero **“httpd-ssl.conf”** y el puerto **443**.  
+
+##### Problemas al cerrar el Panel de control
+
+` Exception EAccessViolation in module xampp-control.exe at 0025B2AE.
+  Access violation at address 0065B2AE in module 'xampp-controle.exe'.
+  Read of address 00000042.`  
+
+Antes de ejecutar XAMPP, ir a la carpeta `C:\xampp`, buscar el programa `xampp-control.exe`, click boton derecho, ir a Propiedades, ir a la pestaña de `Compatibilidad`, y marcar la opción ** Ejecutar como Administrador** Aplicar. 
 
 #### WAMP
 
@@ -53,6 +85,8 @@ Una vez que hayas cambiado el puerto utilizado por Apache en XAMPP, deberás uti
 ### Laragon
 
 - [Descargar Laragon](https://laragon.org/download/)
+- [Guía Instalación Laragon Windows (Inglés)](https://medium.com/@arunov/how-to-install-laragon-on-windows-a-step-by-step-guide-e24d5b4f9138)
+
 
 ## IDEs
 
@@ -61,11 +95,20 @@ Una vez que hayas cambiado el puerto utilizado por Apache en XAMPP, deberás uti
   - [Ext PHP DevSense](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)
   - [Spanish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)
   - [Temas de Colores](https://devblogs.microsoft.com/visualstudio/custom-themes/)
+
 ## Intro PHP
 
 ### ¿Etiqueta de cierre (?>) en archivos PHP?
 
 Si un archivo es código PHP puro, es preferible omitir la etiqueta de cierre PHP al final del archivo. Esto evita que se añadan accidentalmente espacios en blanco o nuevas líneas después de la etiqueta de cierre PHP, lo que puede causar efectos no deseados porque PHP iniciará el almacenamiento en búfer de salida cuando no hay intención por parte del programador de enviar ninguna salida en ese punto del script.  
+
+## Extensiones de Archivo
+
+Extensiones de archivo y etiquetas Para que el servidor identifique los archivos y scripts PHP, es necesario guardar el archivo con la extensión *".php"*. Las extensiones de archivo PHP más antiguas incluyen _.phtml_
+- .php3
+- .php4
+- .php5
+- .phps
 
 ## Código
 
