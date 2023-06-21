@@ -15,6 +15,11 @@
 
 - [https://infinite.education/skillset/PHP_Developer](https://infinite.education/skillset/PHP_Developer)
 
+## Cursos y Tutoriales Básicos
+
+- [W3Schools - PHP](https://www.w3schools.com/PHP/php_install.asp)
+- [Tutorials Republic - PHP](https://www.tutorialrepublic.com/php-tutorial/)
+- [PHP Apprendice](https://phpapprentice.com/basics.html)
 
 ## Herramientas - Tools of the Trade
 
