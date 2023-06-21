@@ -2,6 +2,7 @@
 
 - [WebAssembly](https://webassembly.org/)
 - [Pyscript](https://pyscript.net/)
+- [Appian](https://appian.com/)
 
 ## Glosario
 
