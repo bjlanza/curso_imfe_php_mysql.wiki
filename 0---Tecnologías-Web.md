@@ -1,6 +1,7 @@
 # Tecnologías Web
 
 - [WebAssembly](https://webassembly.org/)
+- [Pyscript](https://pyscript.net/)
 
 ## Glosario
 
