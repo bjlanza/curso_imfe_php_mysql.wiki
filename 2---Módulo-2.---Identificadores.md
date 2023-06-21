@@ -25,9 +25,9 @@ Ejemplo:
 ```php
 <?php
 
-//Comentario de una linea, la siguiente linea es interpretada como código de programación
+// Comentario de una linea, la siguiente linea es interpretada como código de programación
 echo 'Linea de código';
-#Comentario de una linea, tiene la misma utilidad que "//".
+# Comentario de una linea, tiene la misma utilidad que "//". (Estilo Perl)
 echo 'Linea de código';
 /* Comentario multilínea
 es capaz de abarcar muchas líneas,
@@ -74,6 +74,7 @@ Aquí hay una lista de todos los tipos de datos disponibles y ejemplos al crear 
 - **array:** nodos de datos asignados con índices, o posiciones dentro del array contenido.
 - **object:** datos que contienen pares clave/valor.
 - **null:** sin valor asignado
+- **resources:** (como conexiones a bases de datos)
 
 ## Identificadores
 
