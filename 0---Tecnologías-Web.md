@@ -13,9 +13,20 @@
 - [Las diferencias entre inicializar, definir, declarar una variable](https://qastack.mx/programming/23345554/the-differences-between-initialize-define-declare-a-variable)
 - [PHP Vs Angular](https://kinsta.com/blog/php-vs-angular/)
 
+### Codificación Multibyte
+
+- [https://blogprog.gonzalolopez.es/articulos/cadenas-de-caracteres-multibyte.html](https://blogprog.gonzalolopez.es/articulos/cadenas-de-caracteres-multibyte.html)
+- [https://www.php.net/manual/es/mbstring.php4.req.php](https://www.php.net/manual/es/mbstring.php4.req.php)
+- [https://www.php.net/manual/es/book.mbstring.php](https://www.php.net/manual/es/book.mbstring.php)
+- [https://www.base64encode.org/es/](https://www.base64encode.org/es/)
+- [https://manuales.guebs.com/php/function.mb-convert-encoding.html](https://manuales.guebs.com/php/function.mb-convert-encoding.html)
+- [https://en.wikipedia.org/wiki/Variable-width_encoding](https://en.wikipedia.org/wiki/Variable-width_encoding)
+
+
 ## Glosario
 
 - [Algoritmo](https://es.wikipedia.org/wiki/Algoritmo)
+- [Tipado Pato](https://es.wikipedia.org/wiki/Duck_typing)
 - [LAMP - Wikipedia](https://es.wikipedia.org/wiki/LAMP)
 - [MEAN Stack - Wikipedia](https://es.wikipedia.org/wiki/MEAN)
 - [Script Informática](https://es.wikipedia.org/wiki/Script)
