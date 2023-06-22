@@ -76,6 +76,24 @@ Aquí hay una lista de todos los tipos de datos disponibles y ejemplos al crear 
 - **null:** sin valor asignado
 - **resources:** (como conexiones a bases de datos)
 
+### Determinar si una variable está definida y no es NULL
+
+Se utiliza la función `isset`
+
+```php
+<?php
+
+$var = '';
+
+// Esto evaluará a TRUE así que el texto se imprimirá.
+if (isset($var)) {
+    echo "Esta variable está definida, así que se imprimirá";
+}
+```
+
+[Manual PHP - isset](https://www.php.net/manual/es/function.isset.php)
+
+
 ## Identificadores
 
 ### Reglas a la hora de definir identificadores
