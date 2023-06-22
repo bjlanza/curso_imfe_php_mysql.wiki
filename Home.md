@@ -1,1 +1,1 @@
-Bienvenidos a la página del curso del sobre PHP y MySQL de IMFE - Ayuntamiento de Málaga.
+Bienvenidos a la página del curso del sobre PHP y MySQL del IMFE. Instituto Municipal para la Formación y el Empleo - Ayuntamiento de Málaga.
