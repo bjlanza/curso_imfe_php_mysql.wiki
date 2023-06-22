@@ -16,6 +16,7 @@
 ### Codificación Multibyte
 
 - [https://blogprog.gonzalolopez.es/articulos/cadenas-de-caracteres-multibyte.html](https://blogprog.gonzalolopez.es/articulos/cadenas-de-caracteres-multibyte.html)
+- [https://www.w3trainingschool.com/difference-strlen-mb_strlen-functions-php](https://www.w3trainingschool.com/difference-strlen-mb_strlen-functions-php)
 - [https://www.php.net/manual/es/mbstring.php4.req.php](https://www.php.net/manual/es/mbstring.php4.req.php)
 - [https://www.php.net/manual/es/book.mbstring.php](https://www.php.net/manual/es/book.mbstring.php)
 - [https://www.base64encode.org/es/](https://www.base64encode.org/es/)
