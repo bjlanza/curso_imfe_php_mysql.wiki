@@ -58,3 +58,36 @@ echo "La hora del servidor Apache es: " . $serverTime;
 
 </body>
 ```
+
+``` php
+<!DOCTYPE html>
+<html>
+
+<body >
+<center>
+
+<div style="color: Aqua; background-color: Black; font-size: 20px; padding: 10px;
+display: inline-block; text-align: center;" >
+<?php
+
+$t= date("h");
+echo"<p> The hour of the server is $t<p>" ;
+
+if($t<10){
+echo("Buenos días");
+
+}
+
+else if($t<20){
+echo("Buenas tardes");
+}
+
+else{
+echo("Buenas noches");
+}
+
+?>
+</div>
+</body>
+</html>
+```
