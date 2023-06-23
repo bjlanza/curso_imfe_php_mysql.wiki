@@ -39,7 +39,7 @@ echo $tipo;
 ## Ejemplos Códigos
 
 ### Obtener y cambiar la zona horaria del servidor.
-``` html
+``` php
 <!DOCTYPE html>
 <html>
 <body>
