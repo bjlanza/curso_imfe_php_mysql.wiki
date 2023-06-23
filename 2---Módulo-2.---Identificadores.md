@@ -98,6 +98,7 @@ if (isset($var)) {
 ### VarDump
 
 - [Manual PHP - vardump](https://www.phptutorial.net/php-tutorial/php-var_dump/)
+- [W3School - Ejercicios Var Dump](https://www.w3schools.com/PHP/func_var_var_dump.asp)
 
 ## Identificadores
 
