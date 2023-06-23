@@ -27,11 +27,12 @@
 ## Glosario
 
 - [Algoritmo](https://es.wikipedia.org/wiki/Algoritmo)
-- [Tipado Pato](https://es.wikipedia.org/wiki/Duck_typing)
+- [ASCII](https://es.wikipedia.org/wiki/ASCII)
+- [Carácter (Tipo de Dato)](https://es.wikipedia.org/wiki/Car%C3%A1cter_(tipo_de_dato))
 - [LAMP - Wikipedia](https://es.wikipedia.org/wiki/LAMP)
 - [MEAN Stack - Wikipedia](https://es.wikipedia.org/wiki/MEAN)
+- [Notación Hungara](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara)
 - [Script Informática](https://es.wikipedia.org/wiki/Script)
 - [Scripts del Lado del Servidor - Wikipedia](https://es.wikipedia.org/wiki/Script_del_lado_del_servidor)
-- [Carácter (Tipo de Dato)](https://es.wikipedia.org/wiki/Car%C3%A1cter_(tipo_de_dato))
-- [ASCII](https://es.wikipedia.org/wiki/ASCII)
+- [Tipado Pato](https://es.wikipedia.org/wiki/Duck_typing)
 - [Vector (Array) - Wikipedia](https://es.wikipedia.org/wiki/Vector_(inform%C3%A1tica))
