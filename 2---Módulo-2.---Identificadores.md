@@ -13,9 +13,11 @@ Idealmente, se debería escribir código PHP que se adhiera a un estándar conoc
 - [Leer sobre PSR-4](https://www.php-fig.org/psr/psr-4/)
 - [Leer sobre PER Coding Style](https://www.php-fig.org/per/coding-style/)
 - [Leer sobre PEAR Coding Standards](https://pear.php.net/manual/en/standards.php)
-- [Leer sobreSymfony Coding Standards](https://symfony.com/doc/current/contributing/code/standards.html)
+- [Leer sobre Symfony Coding Standards](https://symfony.com/doc/current/contributing/code/standards.html)
 
-Los comentarios en php son muy similar a los comentarios en C, C++ y Perl. Permite comentarios de una sola línea (de dos formas) y comentarios multilineas.
+## Comentarios
+
+Los comentarios en PHP son muy similar a los comentarios en C, C++ y Perl. Permite comentarios de una sola línea (de dos formas) y comentarios multilíneas.
 
 Los comentarios son escrituras fueras de la programación, lo que significa que el intérprete de PHP no ejecuta nada sobre esas líneas, las cuales tienen como única utilidad especificar al programador en turno ciertas instrucciones, anotaciones o notas mentales de quien hizo el código.
 
