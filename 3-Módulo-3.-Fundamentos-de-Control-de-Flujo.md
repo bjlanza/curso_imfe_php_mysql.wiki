@@ -7,6 +7,7 @@
 
 ## Estructuras de Control
 
+Recursos educativos:  
 - [https://www.php.net/manual/es/language.control-structures.php](https://www.php.net/manual/es/language.control-structures.php)
 - [https://aulab.es/articulos-guias-avanzadas/32/secuencia-seleccion-e-iteracion-en-php](https://aulab.es/articulos-guias-avanzadas/32/secuencia-seleccion-e-iteracion-en-php)
 - [https://www.w3schools.com/php/php_if_else.asp](https://www.w3schools.com/php/php_if_else.asp)
@@ -14,3 +15,46 @@
 - [https://desarrolloweb.com/manuales/manual-php.html#subtitle22](https://desarrolloweb.com/manuales/manual-php.html#subtitle22)
 - [https://www.geeksforgeeks.org/php-decision-making/?ref=lbp](https://www.geeksforgeeks.org/php-decision-making/?ref=lbp)
 - [https://www.guru99.com/control-structures-and-loops.html](https://www.guru99.com/control-structures-and-loops.html)
+
+### Flujogramas
+
+- [Wikipedia - Diagrama de Flujo](https://es.wikipedia.org/wiki/Diagrama_de_flujo)
+- [Símbolos comunes de Diagrama de Flujo](https://www.lucidchart.com/pages/es/simbolos-comunes-de-los-diagramas-de-flujo)
+
+### Operador Ternario
+
+- [Wikipedia - Operador Ternario](https://es.wikipedia.org/wiki/Operador_ternario)
+
+``` php
+<?php
+    
+$edad = 8;
+$tipo = $edad >= 18 ? "adulto" : "menor";
+echo $tipo;
+
+?>
+```
+
+
+## Ejemplos Códigos
+
+### Obtener y cambiar la zona horaria del servidor.
+``` html
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+
+date_default_timezone_set('Europe/Madrid'); // Establecer la zona horaria de Madrid, España
+
+$timezone = date_default_timezone_get();
+
+echo "La zona horaria actual es: " . $timezone ."<br>";
+$serverTime = date("H:i:s"); // Obtener la hora del servidor Apache
+echo "La hora del servidor Apache es: " . $serverTime;
+
+?>
+
+</body>
+```
