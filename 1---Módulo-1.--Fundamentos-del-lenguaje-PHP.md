@@ -21,6 +21,11 @@
 - [Tutorials Republic - PHP](https://www.tutorialrepublic.com/php-tutorial/)
 - [PHP Apprendice](https://phpapprentice.com/basics.html)
 
+## Preparación Entrevistas
+-  [https://www.edureka.co/blog/interview-questions/php-interview-questions/](https://www.edureka.co/blog/interview-questions/php-interview-questions/)
+- [https://www.testgorilla.com/blog/php-interview-questions/](https://www.testgorilla.com/blog/php-interview-questions/)
+- [https://www.indeed.com/career-advice/interviewing/php-interview-questions](https://www.indeed.com/career-advice/interviewing/php-interview-questions)
+
 ## Herramientas - Tools of the Trade
 
 ### Sandbox
