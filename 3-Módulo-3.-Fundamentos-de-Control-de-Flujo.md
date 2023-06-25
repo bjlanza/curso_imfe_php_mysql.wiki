@@ -15,6 +15,8 @@ Recursos educativos:
 - [https://desarrolloweb.com/manuales/manual-php.html#subtitle22](https://desarrolloweb.com/manuales/manual-php.html#subtitle22)
 - [https://www.geeksforgeeks.org/php-decision-making/?ref=lbp](https://www.geeksforgeeks.org/php-decision-making/?ref=lbp)
 - [https://www.guru99.com/control-structures-and-loops.html](https://www.guru99.com/control-structures-and-loops.html)
+- [https://www.guru99.com/php-loop.html](https://www.guru99.com/php-loop.html)
+- [https://www.geeksforgeeks.org/php-loops/](https://www.geeksforgeeks.org/php-loops/)
 
 ### Flujogramas
 
