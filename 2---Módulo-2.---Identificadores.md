@@ -93,7 +93,7 @@ if (isset($var)) {
 }
 ```
 
-[Manual PHP - isset](https://www.php.net/manual/es/function.isset.php)
+- [Manual PHP - isset](https://www.php.net/manual/es/function.isset.php)
 
 ### VarDump
 
