@@ -69,12 +69,37 @@ Para llamar a la función, se utiliza el nombre de la función seguido de un par
 echo hello_world(); // => "Hola Mundo"
 ```
 
+### Funciones con Parámetros  
+
+- [https://www.php.net/manual/es/functions.arguments.php](https://www.php.net/manual/es/functions.arguments.php)
+
 Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.  
+
+``` php
+function miFunc($unParámetro, $otroParámetro){
+    // Código a ejecutar
+}
+```
 
 ``` php
 function saludar($nombre, $apellido) {
     echo "hola $nombre $apellido\n";
 }
+```
+
+``` php
+<?php
+// Definición de la función
+function getSuma($num1, $num2){
+  $suma = $num1 + $num2;
+  echo "La suma de los dos números $num1 y $num2 es : $sum";
+}
+
+
+
+// Llamada a la función
+getSum(10, 20);
+?>
 ```
 
 Entonces, se pueden pasar los valores cuando se invoca una función. En la función **saludar**, "Borja" se asigna a $nombre y "Lanza" a $apellido.
@@ -106,8 +131,15 @@ Antes de crear nuestra primera función definida por el usuario, veamos las regl
 - Se considera una buena práctica utilizar nombres de función descriptivos.
 - Las funciones también pueden aceptar parámetros y valores de retorno.
 
-## Argumentos de Funciones
-- [https://www.php.net/manual/es/functions.arguments.php](https://www.php.net/manual/es/functions.arguments.php)
+## Funciones Anónimas
+
+// Desde PHP 5.3 es posible declarar funciones anónimas;
+
+``` php
+$inc = function ($x) {
+    return $x + 1;
+};
+```
 
 ## Closures (Cierres)
 También se pueden crear funciones sin nombre llamadas closures. Las closures pueden almacenarse en variables o pasarse a otras funciones.  
