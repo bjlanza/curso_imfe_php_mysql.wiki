@@ -1,9 +1,33 @@
 # Funciones Básicas
 
+## Conceptos 
+
 - **Procedimiento**: Es un conjunto de instrucciones que cumplen una tarea
 - **Función**: Como un procedimiento pero retorna un valor
 - **Clase**: Concepto de programación orientada a objetos, es una forma de encapsular funcionalidad, contiene campos y métodos.
 - **Método**: Puede ser un procedimiento o una función, la diferencia es que le pertenece a una clase.
+
+### Parámetros vs Argumentos  
+
+- [https://learn.microsoft.com/es-es/dotnet/visual-basic/programming-guide/language-features/procedures/differences-between-parameters-and-arguments](https://learn.microsoft.com/es-es/dotnet/visual-basic/programming-guide/language-features/procedures/differences-between-parameters-and-arguments)
+
+Un parámetro es una propiedad intrínseca de un procedimiento, dado que está incluido en su definición. Por ejemplo, un procedimiento que calcule la suma de dos números enteros necesitará dos parámetros, uno para cada número.  
+En general, un procedimiento puede ser definido con cualquier número de parámetros (o ninguno). Si un procedimiento tiene parámetros, la parte de su definición que los especifica es llamada lista de parámetros.  
+
+En tanto, los argumentos son más bien los valores actuales asignados a los parámetros variables cuando la función es llamada.  
+
+Cuando se realiza una llamada a la función, los "valores" pasados se denominan argumentos.  
+
+En la práctica no se suele distinguir tajantemente entre ambos términos.  
+
+Se recomienda habitualmente definir las funciones con pocos parámetros.
+La idea de utilizar pocos parámetros busca conseguir: código limpio, legible, fácil de entender, escribir, leer y darle mantenimiento. 
+
+## Funciones vs Métodos 
+Una definición muy general de la diferencia principal entre una Función y un Método es:  
+
+- Las funciones se definen fuera de las clases.
+- Los métodos se definen dentro de y son parte de las clases.
 
 ## Código Reutilizable 
 
@@ -25,10 +49,24 @@ Para llamar a la función, se utiliza el nombre de la función seguido de un par
 echo hello_world(); // => "Hola Mundo"
 ```
 
-Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.
+Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.  
 
+
+Antes de crear nuestra primera función definida por el usuario, veamos las reglas que debemos seguir al crear nuestras propias funciones.  
+
+- Los nombres de las funciones deben empezar por una letra o un guión bajo, pero no por un número.
+- El nombre de la función debe ser único
+- El nombre de la función no debe contener espacios
+- Se considera una buena práctica utilizar nombres de función descriptivos.
+- Las funciones también pueden aceptar parámetros y valores de retorno.
+
+## Argumentos de Funciones
+- [https://www.php.net/manual/es/functions.arguments.php](https://www.php.net/manual/es/functions.arguments.php)
 
 ## Funciones de tipado fuerte en PHP
+
+- [https://parzibyte.me/blog/2018/10/04/funciones-chequeo-tipos-php-7/](https://parzibyte.me/blog/2018/10/04/funciones-chequeo-tipos-php-7/)
+- [https://codersfree.com/courses-status/aprende-php-y-mysql-desde-cero/funciones-con-tipado-definido-en-php](https://codersfree.com/courses-status/aprende-php-y-mysql-desde-cero/funciones-con-tipado-definido-en-php)
 
 ``` php
 #<?php
@@ -36,6 +74,36 @@ function primeraLetra(string $palabra):string{
     return $palabra[0];
 }
 ```
+
+## Obtener todos los parámetros pasados a una función
+
+
+``` php
+
+function parametros() {
+    $numargs = func_num_args();
+    if ($numargs > 0) {
+        echo func_get_arg(0) . ' | ';
+    }
+    $args_array = func_get_args();
+    foreach ($args_array as $key => $arg) {
+        echo $key . ' - ' . $arg . ' | ';
+    }
+}
+
+parametros('Hello', 'World'); // Hello | 0 - Hello | 1 - World |
+
+```
+## Resumen
+
+- Definir función en PHP: Función es un bloque de código que realiza una tarea específica.
+- Una función incorporada en PHP es una función que viene con PHP.
+- PHP tiene más de 700 funciones incorporadas
+- Las funciones de cadena manipulan datos de cadena
+- Funciones numéricas manipulan datos numéricos
+- Funciones de fecha manipulan datos de fecha
+- Otras funciones como is_array, fopen etc. son usadas para manipular arrays y archivos respectivamente.
+- Las funciones definidas por el usuario son funciones que puede crear cada persona para mejorar PHP.
 
 ## Ejemplos código Funciones
 
