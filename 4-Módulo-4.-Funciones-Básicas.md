@@ -19,6 +19,9 @@ Para llamar a la función, se utiliza el nombre de la función seguido de un par
 ``` php
 echo hello_world(); // => "Hola Mundo"
 ```
+
+Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.
+
 ## Recursos Educativos
 
 - [https://www.php.net/manual/es/language.functions.php](https://www.php.net/manual/es/language.functions.php)
