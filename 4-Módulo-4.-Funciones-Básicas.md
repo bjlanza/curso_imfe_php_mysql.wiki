@@ -33,7 +33,27 @@ Una definición muy general de la diferencia principal entre una Función y un M
 
 Una función permite almacenar código bajo un nombre y ejecutarlo posteriormente.   
 
+## Funciones incorporadas en PHP
+
+Una función es un bloque de código autónomo que realiza una tarea específica.  
+
+PHP tiene una enorme colección de funciones internas o incorporadas que puede llamar directamente dentro de sus scripts PHP para realizar una tarea específica, como `gettype()`, `print_r()`, `var_dump`, etc.  
+
+Por favor revise la sección de referencia de PHP para una lista completa de funciones útiles incorporadas en PHP.  
+
+## Funciones definidas por el usuario 
+
+- [https://www.php.net/manual/es/functions.user-defined.php](https://www.php.net/manual/es/functions.user-defined.php)
+
+Además de las funciones incorporadas, PHP también permite definir funciones propias. Es una forma de crear bloques de código reutilizables que realizan tareas específicas y pueden ser guardados y mantenidos por separado del programa principal. Estas son algunas ventajas de usar funciones:
+
+- **Las funciones reducen la repetición de código dentro de un programa** - La función le permite extraer bloques de código de uso común en un único componente. Ahora se puede realizar la misma tarea llamando a esta función donde se desee dentro del programa sin tener que copiar y pegar el mismo bloque de código una y otra vez.
+- **Las funciones hacen que el código sea mucho más fácil de mantener** - Dado que una función creada una vez puede ser utilizada muchas veces, por lo que cualquier cambio realizado dentro de una función se implementa automáticamente en todos los lugares sin tocar los varios archivos.
+- **Las funciones hacen que sea más fácil eliminar los errores** - Cuando el programa se subdivide en funciones, si se produce algún error usted sabe exactamente qué función está causando el error y dónde encontrarla. Por lo tanto, la corrección de errores se hace mucho más fácil.
+- **Las funciones pueden ser reutilizadas en otra aplicación** - Debido a que una función está separada del resto del programa, es fácil reutilizar la misma función en otras aplicaciones con sólo incluir el archivo php que contiene esas funciones.  
+
 Una función siempre empieza con la palabra clave `function` seguida del nombre con paréntesis y luego llaves de apertura y cierre alrededor del código.  
+ 
 ``` php
 <?php
 // Se define una función con la palabra reservada "function":
@@ -98,7 +118,12 @@ $sum = function ($a, $b) {
 };
 ```
 
+Para ejecutar un closure, coloque un paréntesis después de la variable que contiene el closure.
 
+``` php
+echo $sum(1, 2) . "\n";
+
+```
 ## Funciones de tipado fuerte en PHP
 
 - [https://parzibyte.me/blog/2018/10/04/funciones-chequeo-tipos-php-7/](https://parzibyte.me/blog/2018/10/04/funciones-chequeo-tipos-php-7/)
