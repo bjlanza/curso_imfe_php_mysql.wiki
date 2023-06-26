@@ -1,5 +1,24 @@
 # Funciones Básicas
 
+## Código Reutilizable 
+
+Una función permite almacenar código bajo un nombre y ejecutarlo posteriormente.   
+
+Una función siempre empieza con la palabra clave `function` seguida del nombre con paréntesis y luego llaves de apertura y cierre alrededor del código.  
+``` php
+<?php
+// Se define una función con la palabra reservada "function":
+function hello_world() {
+    return 'Hola Mundo';
+}
+
+```
+
+Para llamar a la función, se utiliza el nombre de la función seguido de un paréntesis.
+
+``` php
+echo hello_world(); // => "Hola Mundo"
+```
 ## Recursos Educativos
 
 - [https://www.php.net/manual/es/language.functions.php](https://www.php.net/manual/es/language.functions.php)
