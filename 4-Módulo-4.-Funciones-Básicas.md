@@ -1,5 +1,10 @@
 # Funciones Básicas
 
+- **Procedimiento**: Es un conjunto de instrucciones que cumplen una tarea
+- **Función**: Como un procedimiento pero retorna un valor
+- **Clase**: Concepto de programación orientada a objetos, es una forma de encapsular funcionalidad, contiene campos y métodos.
+- **Método**: Puede ser un procedimiento o una función, la diferencia es que le pertenece a una clase.
+
 ## Código Reutilizable 
 
 Una función permite almacenar código bajo un nombre y ejecutarlo posteriormente.   
@@ -21,6 +26,16 @@ echo hello_world(); // => "Hola Mundo"
 ```
 
 Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.
+
+
+## Funciones de tipado fuerte en PHP
+
+``` php
+#<?php
+function primeraLetra(string $palabra):string{
+    return $palabra[0];
+}
+```
 
 ## Recursos Educativos
 
