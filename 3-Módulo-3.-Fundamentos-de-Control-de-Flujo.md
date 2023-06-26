@@ -7,7 +7,24 @@
 
 ## Estructuras de Control
 
-Recursos educativos:  
+### Bucles While
+
+
+``` php
+<?php
+
+// Código PHP de un bucle While
+$num = 2;
+
+while ($num < 12) {
+	$num += 2;
+	echo $num, "\n";
+}
+
+?>
+```
+
+## Recursos educativos:  
 - [https://www.php.net/manual/es/language.control-structures.php](https://www.php.net/manual/es/language.control-structures.php)
 - [https://aulab.es/articulos-guias-avanzadas/32/secuencia-seleccion-e-iteracion-en-php](https://aulab.es/articulos-guias-avanzadas/32/secuencia-seleccion-e-iteracion-en-php)
 - [https://www.w3schools.com/php/php_if_else.asp](https://www.w3schools.com/php/php_if_else.asp)
