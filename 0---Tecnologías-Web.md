@@ -8,6 +8,19 @@
 
 - [You.com](https://you.com/)
 
+## Realizar un Fork de un repositorio de GitHub
+
+FORK DE GITHUB EN VSCODE
+Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, puedes seguir estos pasos:  
+- Abre Visual Studio Code y accede al terminal integrado. Puedes abrirlo usando el atajo de teclado `CTRL + `` en Linux, macOS o Windows.
+- Clona el repositorio de GitHub que deseas “forkear” usando el comando git clone seguido de la URL del repositorio.
+- Una vez que hayas clonado el repositorio, puedes trabajar en él como lo harías con cualquier otro proyecto en Visual Studio Code.
+- También puedes usar la integración de GitHub en Visual Studio Code para clonar un repositorio directamente desde la interfaz de usuario.
+- Si teneis en VSC el git copilot, haceis fork en el repo y en la pagina welcome de VSC dais directamente a clonar repositorio click al elegido y seguís los pasos para crear carpeta donde guardarlo
+
+- [https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository](https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository)
+- [https://desarrolloweb.com/articulos/git-clone-clonar-repositorio.html](https://desarrolloweb.com/articulos/git-clone-clonar-repositorio.html)
+
 ## Preguntas Conceptos Informática
 
 - [Las diferencias entre inicializar, definir, declarar una variable](https://qastack.mx/programming/23345554/the-differences-between-initialize-define-declare-a-variable)
