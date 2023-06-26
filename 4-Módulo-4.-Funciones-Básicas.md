@@ -51,6 +51,32 @@ echo hello_world(); // => "Hola Mundo"
 
 Se pueden establecer valores que se pasarán a una función. Para ello, escriba variables entre los paréntesis de la función. Cada uno de ellos deberá estar separado por una coma.  
 
+``` php
+function saludar($nombre, $apellido) {
+    echo "hola $nombre $apellido\n";
+}
+```
+
+Entonces, se pueden pasar los valores cuando se invoca una función. En la función **saludar**, "Borja" se asigna a $nombre y "Lanza" a $apellido.
+
+``` php
+saludar('John', 'Smith');
+}
+```
+
+También se puede devolver un valor desde una función. Sólo se puede devolver un único valor desde una función.  
+
+``` php
+function capitalizar($value) {
+    return mb_strtoupper($value);
+}
+```
+Cuando se llama a una función, ésta devuelve un valor que se puede almacenar en una variable.
+
+``` php
+$ciudad = capitalizar('malaga');
+echo "$ciudad\n";
+```
 
 Antes de crear nuestra primera función definida por el usuario, veamos las reglas que debemos seguir al crear nuestras propias funciones.  
 
@@ -62,6 +88,16 @@ Antes de crear nuestra primera función definida por el usuario, veamos las regl
 
 ## Argumentos de Funciones
 - [https://www.php.net/manual/es/functions.arguments.php](https://www.php.net/manual/es/functions.arguments.php)
+
+## Closures (Cierres)
+También se pueden crear funciones sin nombre llamadas closures. Las closures pueden almacenarse en variables o pasarse a otras funciones.  
+
+``` php
+$sum = function ($a, $b) {
+    return $a + $b;
+};
+```
+
 
 ## Funciones de tipado fuerte en PHP
 
