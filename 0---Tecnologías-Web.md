@@ -48,5 +48,6 @@ Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, pued
 - [Notación Hungara - Wikipedia](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara)
 - [Script Informática - Wikipedia](https://es.wikipedia.org/wiki/Script)
 - [Scripts del Lado del Servidor - Wikipedia](https://es.wikipedia.org/wiki/Script_del_lado_del_servidor)
+- [Snippet - Wikipedia](https://es.wikipedia.org/wiki/Snippet)
 - [Tipado Pato - Wikipedia](https://es.wikipedia.org/wiki/Duck_typing)
 - [Vector (Array) - Wikipedia](https://es.wikipedia.org/wiki/Vector_(inform%C3%A1tica))
