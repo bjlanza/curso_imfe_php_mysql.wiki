@@ -37,6 +37,28 @@ function primeraLetra(string $palabra):string{
 }
 ```
 
+## Ejemplos código Funciones
+
+### Separa las letras de una palabra con guiones
+
+``` php
+<?php
+
+function escribe_separa($cadena){ 
+   	for ($i=0;$i<strlen($cadena);$i++){ 
+      	echo $cadena[$i]; 
+      	if ($i<strlen($cadena)-1) 
+         	echo "-"; 
+   	} 
+} 
+
+escribe_separa ("hola"); 
+echo "\n"; 
+escribe_separa ("Texto mas largo, a ver lo que hace"); 
+?> 
+```
+
+
 ## Recursos Educativos
 
 - [https://www.php.net/manual/es/language.functions.php](https://www.php.net/manual/es/language.functions.php)
