@@ -100,6 +100,57 @@ if (isset($var)) {
 - [Manual PHP - vardump](https://www.phptutorial.net/php-tutorial/php-var_dump/)
 - [W3School - Ejercicios Var Dump](https://www.w3schools.com/PHP/func_var_var_dump.asp)
 
+
+## Arrays
+
+### Arrays Asociativos
+
+```php
+<?php
+// Crear un array asociativo multidimensional
+$empleados = array(
+    "empleado1" => array(
+        "nombre" => "Juan",
+        "edad" => 30,
+        "puesto" => "Gerente"
+    ),
+    "empleado2" => array(
+        "nombre" => "María",
+        "edad" => 25,
+        "puesto" => "Analista"
+    ),
+    "empleado3" => array(
+        "nombre" => "Pedro",
+        "edad" => 28,
+        "puesto" => "Desarrollador"
+    )
+);
+
+// Acceder a los valores del array
+echo $empleados["empleado1"]["nombre"]; // Imprime "Juan"
+echo $empleados["empleado2"]["edad"]; // Imprime 25
+echo $empleados["empleado3"]["puesto"]; // Imprime "Desarrollador"
+
+// Modificar valores del array
+$empleados["empleado2"]["puesto"] = "Diseñador";
+$empleados["empleado3"]["edad"] = 30;
+
+// Agregar un nuevo empleado
+$empleados["empleado4"] = array(
+    "nombre" => "Laura",
+    "edad" => 35,
+    "puesto" => "Contadora"
+);
+
+// Recorrer el array con un bucle foreach
+foreach ($empleados as $empleado => $detalles) {
+    echo "Empleado: $empleado<br>";
+    echo "Nombre: " . $detalles["nombre"] . "<br>";
+    echo "Edad: " . $detalles["edad"] . "<br>";
+    echo "Puesto: " . $detalles["puesto"] . "<br><br>";
+}
+```
+
 ## Identificadores
 
 ### Reglas a la hora de definir identificadores
