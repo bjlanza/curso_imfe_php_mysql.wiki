@@ -187,6 +187,41 @@ function parametros() {
 parametros('Hello', 'World'); // Hello | 0 - Hello | 1 - World |
 
 ```
+
+### Ejemplo Calcular IVA
+
+``` php
+<?php
+
+/**
+ * Calcula el precio total de un producto con IVA.
+ *
+ * @author     Borja
+ * @version    0.1
+ * @param float $precioSinIva El precio del producto sin IVA.
+ * @param float $porcentajeIva Optional. El porcentaje de IVA a aplicar (por defecto: 21%).
+ * @return float El precio total del producto con IVA.
+ */
+function calcularPrecioConIva(float $precioSinIva, $porcentajeIva = 21) {
+    // Calcula el valor del IVA
+    $iva = ($precioSinIva * $porcentajeIva) / 100;
+    
+    // Calcula el precio total con IVA
+    $precioTotal = $precioSinIva + $iva;
+    
+    // Devuelve el precio total con IVA
+    return $precioTotal;
+}
+
+// Ejemplo de uso
+$precio = 100; // Precio sin IVA
+$iva = 21; // Porcentaje de IVA (opcional, por defecto es 21%)
+
+$precioConIva = calcularPrecioConIva($precio, $iva);
+echo "El precio total con IVA es: " . $precioConIva;
+
+```
+
 ## Resumen
 
 - Definir función en PHP: Función es un bloque de código que realiza una tarea específica.
