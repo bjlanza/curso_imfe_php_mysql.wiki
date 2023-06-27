@@ -43,6 +43,7 @@ Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, pued
 - [ASCII - Wikipedia](https://es.wikipedia.org/wiki/ASCII)
 - [Azúcar Sintáctico - Wikipedia](https://es.wikipedia.org/wiki/Az%C3%BAcar_sint%C3%A1ctico)
 - [Carácter (Tipo de Dato)](https://es.wikipedia.org/wiki/Car%C3%A1cter_(tipo_de_dato))
+- [KISS - Principio](https://blog.gitnux.com/es/principio-kiss/)
 - [LAMP - Wikipedia](https://es.wikipedia.org/wiki/LAMP)
 - [MEAN Stack - Wikipedia](https://es.wikipedia.org/wiki/MEAN)
 - [Notación Hungara - Wikipedia](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara)
