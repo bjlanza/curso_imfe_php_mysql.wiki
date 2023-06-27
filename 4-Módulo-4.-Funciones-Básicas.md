@@ -221,6 +221,32 @@ $precioConIva = calcularPrecioConIva($precio, $iva);
 echo "El precio total con IVA es: " . $precioConIva;
 
 ```
+### Función con Enumeración de Tipos de IVA
+
+``` php
+/**
+ * Tipos de IVA disponibles
+ */
+class TipoIva {
+    const REDUCIDO = 0.04;
+    const GENERAL = 0.21;
+    const INTERMEDIO = 0.10;
+}
+
+/**
+ * Calcula el precio total de un producto con IVA
+ *
+ * @param float $precioSinIva El precio del producto sin IVA
+ * @param float $tipoIva El tipo de IVA a aplicar (por defecto TipoIva::GENERAL)
+ * @return float El precio total del producto con IVA
+ */
+function calcularIva($precioSinIva, $tipoIva = TipoIva::GENERAL) {
+    $iva = $precioSinIva * $tipoIva;
+    $precioTotal = $precioSinIva + $iva;
+    return $precioTotal;
+}
+
+```
 
 ## Resumen
 
