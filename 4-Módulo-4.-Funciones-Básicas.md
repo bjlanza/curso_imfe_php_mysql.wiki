@@ -188,6 +188,38 @@ parametros('Hello', 'World'); // Hello | 0 - Hello | 1 - World |
 
 ```
 
+## Resumen
+
+- Definir función en PHP: Función es un bloque de código que realiza una tarea específica.
+- Una función incorporada en PHP es una función que viene con PHP.
+- PHP tiene más de 700 funciones incorporadas
+- Las funciones de cadena manipulan datos de cadena
+- Funciones numéricas manipulan datos numéricos
+- Funciones de fecha manipulan datos de fecha
+- Otras funciones como is_array, fopen etc. son usadas para manipular arrays y archivos respectivamente.
+- Las funciones definidas por el usuario son funciones que puede crear cada persona para mejorar PHP.
+
+## Ejemplos código Funciones
+
+### Separa las letras de una palabra con guiones
+
+``` php
+<?php
+
+function escribe_separa($cadena){ 
+   	for ($i=0;$i<strlen($cadena);$i++){ 
+      	echo $cadena[$i]; 
+      	if ($i<strlen($cadena)-1) 
+         	echo "-"; 
+   	} 
+} 
+
+escribe_separa ("hola"); 
+echo "\n"; 
+escribe_separa ("Texto mas largo, a ver lo que hace"); 
+?> 
+```
+
 ### Ejemplo Calcular IVA
 
 ``` php
@@ -246,38 +278,6 @@ function calcularIva($precioSinIva, $tipoIva = TipoIva::GENERAL) {
     return $precioTotal;
 }
 
-```
-
-## Resumen
-
-- Definir función en PHP: Función es un bloque de código que realiza una tarea específica.
-- Una función incorporada en PHP es una función que viene con PHP.
-- PHP tiene más de 700 funciones incorporadas
-- Las funciones de cadena manipulan datos de cadena
-- Funciones numéricas manipulan datos numéricos
-- Funciones de fecha manipulan datos de fecha
-- Otras funciones como is_array, fopen etc. son usadas para manipular arrays y archivos respectivamente.
-- Las funciones definidas por el usuario son funciones que puede crear cada persona para mejorar PHP.
-
-## Ejemplos código Funciones
-
-### Separa las letras de una palabra con guiones
-
-``` php
-<?php
-
-function escribe_separa($cadena){ 
-   	for ($i=0;$i<strlen($cadena);$i++){ 
-      	echo $cadena[$i]; 
-      	if ($i<strlen($cadena)-1) 
-         	echo "-"; 
-   	} 
-} 
-
-escribe_separa ("hola"); 
-echo "\n"; 
-escribe_separa ("Texto mas largo, a ver lo que hace"); 
-?> 
 ```
 
 ### Función para calcular el IVA y con manejo de Excepciones
