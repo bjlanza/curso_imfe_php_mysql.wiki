@@ -135,6 +135,52 @@ Extensiones de archivo y etiquetas Para que el servidor identifique los archivos
 - .php5
 - .phps
 
+## Documentación del Código
+- [https://dataedo.com/blog/how-to-document-php-and-mysql-project](https://dataedo.com/blog/how-to-document-php-and-mysql-project)
+- [https://developer.wordpress.org/coding-standards/inline-documentation-standards/php/](https://developer.wordpress.org/coding-standards/inline-documentation-standards/php/)
+- [https://manual.phpdoc.org/HTMLframesConverter/default/](https://manual.phpdoc.org/HTMLframesConverter/default/)
+
+
+Las funciones y los métodos de clase deben tener el siguiente formato:  
+
+**Summary:** Una explicación breve, de una frase, del propósito de la función, en un máximo de dos líneas. Utilice un punto al final.   
+**Description:** Es un complemento del resumen que ofrece una descripción más detallada. Utilice un punto al final de las frases.  
+**@ignore:** Se utiliza cuando un elemento se destina únicamente a uso interno y debe omitirse del análisis sintáctico.
+**@since x.x.x:** Siempre debe tener 3 dígitos (por ejemplo, @since 3.9.0). La excepción es @since MU (3.0.0).  
+**@access:** Sólo se utiliza para funciones exclusivas del núcleo o clases que implementan APIs "privadas" del núcleo. Si el elemento es privado, saldrá con un mensaje que indique su intención de uso interno.  
+**@see:** Referencia a una función, método o clase de la que se depende en gran medida. Consulte la nota anterior sobre las etiquetas @see en línea para conocer el formato esperado.  
+**@link:** UURL que proporciona más información. Nunca debe utilizarse para hacer referencia a otra función, gancho, clase o método, véase @see.    
+**@global:** Lista los globales de PHP que se usan dentro de la función o método, con una descripción opcional del global. Si se listan múltiples globales, deben estar alineados por tipo, variable y descripción, unos con otros como grupo.  
+**@param:** Anote si el parámetro es Opcional antes de la descripción, e incluya un punto al final. La descripción debe mencionar los valores aceptados, así como el valor por defecto. Por ejemplo: Opcional. Este valor hace algo. Acepta 'post', 'term' o vacío. Vacío por defecto.  
+**@return**: Debe contener todos los tipos de devolución posibles y una descripción para cada uno. Utilice un punto al final. Nota: @return void no debe utilizarse fuera de los temas incluidos por defecto.    
+
+``` php
+/**
+ * Summary.
+ *
+ * Description.
+ *
+ * @since x.x.x
+ *
+ * @see Function/method/class relied on
+ * @link URL
+ * @global type $varname Description.
+ * @global type $varname Description.
+ *
+ * @param type $var Description.
+ * @param type $var Optional. Description. Default.
+ * @return type Description.
+ */
+```
+
+### Generadores de Docs
+- [Doxygen](http://www.doxygen.nl/)
+- [phpDocumentator](http://phpdoc.org/)
+- [Sami](https://github.com/FriendsOfPHP/Sami)
+- [ApiGen](http://www.apigen.org/)
+- [CakePHP API docs](https://github.com/cakephp/cakephp-api-docs)
+- [phpDox](http://phpdox.de/)
+
 ## Código
 
 ### PHP Version  
