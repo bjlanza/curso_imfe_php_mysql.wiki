@@ -280,6 +280,52 @@ escribe_separa ("Texto mas largo, a ver lo que hace");
 ?> 
 ```
 
+### Función para calcular el IVA y con manejo de Excepciones
+
+``` php
+/**
+ * Enumeración de tipos de IVA.
+ */
+class TipoIva {
+    const TIPO_4 = 4;
+    const TIPO_10 = 10;
+    const TIPO_21 = 21;
+}
+
+/**
+ * Calcula el precio total de un producto con IVA.
+ *
+ * @param float $precioSinIva El precio del producto sin IVA.
+ * @param int $tipoIva El tipo de IVA a aplicar (por defecto: TipoIva::TIPO_21).
+ * @return float El precio total del producto con IVA.
+ */
+function calcularPrecioConIva($precioSinIva, $tipoIva = TipoIva::TIPO_21) {
+    // Verifica que el tipo de IVA sea válido
+    if (!in_array($tipoIva, [TipoIva::TIPO_4, TipoIva::TIPO_10, TipoIva::TIPO_21])) {
+        throw new InvalidArgumentException("Tipo de IVA inválido.");
+    }
+    
+    // Calcula el valor del IVA
+    $iva = ($precioSinIva * $tipoIva) / 100;
+    
+    // Calcula el precio total con IVA
+    $precioTotal = $precioSinIva + $iva;
+    
+    // Devuelve el precio total con IVA
+    return $precioTotal;
+}
+
+// Ejemplo de uso
+$precio = 100; // Precio sin IVA
+$tipoIva = TipoIva::TIPO_10; // Tipo de IVA (opcional, por defecto es TipoIva::TIPO_21)
+
+try {
+    $precioConIva = calcularPrecioConIva($precio, $tipoIva);
+    echo "El precio total con IVA es: " . $precioConIva;
+} catch (InvalidArgumentException $e) {
+    echo "Error: " . $e->getMessage();
+}
+```
 
 ## Recursos Educativos
 
