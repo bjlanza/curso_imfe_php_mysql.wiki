@@ -327,6 +327,41 @@ try {
 }
 ```
 
+``` php
+/**
+ * Calcula el diámetro, circunferencia y área de un círculo dado su radio.
+ *
+ * @param float $radio El radio del círculo.
+ * @return string La información del círculo en una cadena de texto.
+ */
+function calcularInformacionCirculo($radio) {
+    // Calcula el diámetro
+    $diametro = 2 * $radio;
+    
+    // Calcula la circunferencia
+    $circunferencia = 2 * M_PI * $radio;
+    
+    // Calcula el área
+    $area = M_PI * pow($radio, 2);
+    
+    // Crea la cadena de texto con la información del círculo
+    $texto = "Radio: " . $radio . "\n";
+    $texto .= "Diámetro: " . $diametro . "\n";
+    $texto .= "Circunferencia: " . $circunferencia . "\n";
+    $texto .= "Área: " . $area . "\n";
+    
+    // Devuelve la cadena de texto con la información del círculo
+    return $texto;
+}
+
+// Ejemplo de uso
+$radio = 5; // Radio del círculo
+
+$informacionCirculo = calcularInformacionCirculo($radio);
+echo $informacionCirculo;
+
+```
+
 ## Recursos Educativos
 
 - [https://www.php.net/manual/es/language.functions.php](https://www.php.net/manual/es/language.functions.php)
