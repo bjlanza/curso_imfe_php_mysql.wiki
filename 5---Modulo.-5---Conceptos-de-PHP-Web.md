@@ -33,6 +33,7 @@ Se utilizan ampliamente en el desarrollo web para obtener y manipular datos envi
 - [https://informaticapc.com/tutorial-php/formularios.php](https://informaticapc.com/tutorial-php/formularios.php)
 - [https://informaticapc.com/tutorial-php/cookies.php](https://informaticapc.com/tutorial-php/cookies.php)
 - [https://oregoom.com/php/formularios/](https://oregoom.com/php/formularios/)
+- [https://diego.com.es/formularios-en-php](https://diego.com.es/formularios-en-php)
 - [https://tutorialphp.net/procesado-de-formularios-con-php-7/recuperar-datos-en-metodos-get-y-post/](https://tutorialphp.net/procesado-de-formularios-con-php-7/recuperar-datos-en-metodos-get-y-post/)
 - [https://www.w3schools.com/pHP//php_forms.asp](https://www.w3schools.com/pHP//php_forms.asp)
 - [https://www.phptutorial.net/php-tutorial/php-form/](https://www.phptutorial.net/php-tutorial/php-form/)
