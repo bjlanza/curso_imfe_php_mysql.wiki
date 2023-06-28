@@ -16,6 +16,13 @@ Se utilizan para acceder a información útil y realizar tareas comunes. A conti
 
 Se utilizan ampliamente en el desarrollo web para obtener y manipular datos enviados por el cliente, almacenar información del usuario, trabajar con archivos y acceder a datos del servidor. Al utilizar las Superglobales, se puede acceder fácilmente a la información necesaria sin tener que preocuparse por el ámbito o el contexto en el que se encuentre la lógica del programa.
 
+
+## Métodos HTTP - GET POST
+
+- [https://developer.mozilla.org/es/docs/Web/HTTP/Methods](https://developer.mozilla.org/es/docs/Web/HTTP/Methods)
+- [https://www.freecodecamp.org/news/http-request-methods-explained/](https://www.freecodecamp.org/news/http-request-methods-explained/)
+- [https://www.w3schools.com/tags/ref_httpmethods.asp](https://www.w3schools.com/tags/ref_httpmethods.asp)
+
 ## Recursos Educativos
 
 - [https://desarrolloweb.com/articulos/317.php](https://desarrolloweb.com/articulos/317.php)
