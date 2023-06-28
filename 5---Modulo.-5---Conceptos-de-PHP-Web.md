@@ -77,6 +77,75 @@ echo '¡Hola ' . htmlspecialchars($_GET["nombre"]) . '!';
 ```
 Ejemplo de uso con `http://localhost/php/get.php?nombre=Malaga`
 
+
+### Ejemplo Formulario POST con Checkbox como booleano.
+
+`form_check.html`
+```html
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Formulario de Registro</title>
+  </head>
+  <body>
+    <h1>Formulario de Registro</h1>
+    <form action="procesar_formulario.php" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+      <br /><br />
+
+      <label for="apellidos">Apellidos:</label>
+      <input type="text" id="apellidos" name="apellidos" required />
+      <br /><br />
+
+      <label for="musica">Música favorita:</label>
+      <select id="musica" name="musica">
+        <option value="rock">Rock</option>
+        <option value="pop">Pop</option>
+        <option value="electrónica">Electrónica</option>
+      </select>
+      <br /><br />
+
+      <label for="instrumento">¿Toca algún instrumento?:</label>
+      <input type="checkbox" id="instrumento" name="instrumento" />
+      <br /><br />
+
+      <input type="submit" value="Enviar" />
+    </form>
+  </body>
+</html>
+```
+
+`form_check.html`
+```php
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Type" 
+      content="text/html; charset=utf-8">
+<title>Procesar Formulario</title>
+</head>
+<body>
+    <h1>Datos del formulario</h1>
+    <?php
+        if ($_SERVER["REQUEST_METHOD"] == "POST") {
+            $nombre = $_POST["nombre"];
+            $apellidos = $_POST["apellidos"];
+            $musica = $_POST["musica"];
+            $instrumento = isset($_POST["instrumento"]) ? "Sí" : "No";
+            
+            echo "<p><strong>Nombre:</strong> $nombre</p>";
+            echo "<p><strong>Apellidos:</strong> $apellidos</p>";
+            echo "<p><strong>Música favorita:</strong> $musica</p>";
+            echo "<p><strong>¿Toca algún instrumento?:</strong> $instrumento</p>";
+        }
+    ?>
+</body>
+</html>
+
+```
 ## Recursos Educativos
 
 - [https://desarrolloweb.com/articulos/317.php](https://desarrolloweb.com/articulos/317.php)
