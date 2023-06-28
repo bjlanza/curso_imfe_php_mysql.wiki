@@ -23,6 +23,60 @@ Se utilizan ampliamente en el desarrollo web para obtener y manipular datos envi
 - [https://www.freecodecamp.org/news/http-request-methods-explained/](https://www.freecodecamp.org/news/http-request-methods-explained/)
 - [https://www.w3schools.com/tags/ref_httpmethods.asp](https://www.w3schools.com/tags/ref_httpmethods.asp)
 
+## Ejemplos Código
+
+### Origen y Destino
+
+Fichero `origen.html`
+```php
+<html>
+  <head>
+    <title>origen.html</title>
+  </head>
+  <body>
+    <a
+      href="destino.php?saludo=hola Caracola&texto=Esto es una variable texto&comentario=Esto es un comentario"
+      >Paso variables saludo y texto a la página destino.php</a
+    >
+  </body>
+</html>
+```
+
+Fichero `destino.php`
+```php
+<HTML>
+<HEAD>
+<TITLE>destino.php</TITLE>
+</HEAD>
+<BODY>
+
+  Variable "saludo": <?php echo $_GET["saludo"]; ?> 
+  <br>
+  Variable "texto" <?php echo $_GET["texto"]; ?>
+  <br>
+  Variable "text" <?php echo $_GET["comentario"]; ?>
+
+</BODY>
+</HTML>
+```
+
+### Ejemplo Parámetros Get
+
+Fichero `get.php`
+```php
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo '¡Hola ' . htmlspecialchars($_GET["nombre"]) . '!';
+?>
+
+</body>
+</html>
+```
+Ejemplo de uso con `http://localhost/php/get.php?nombre=Malaga`
+
 ## Recursos Educativos
 
 - [https://desarrolloweb.com/articulos/317.php](https://desarrolloweb.com/articulos/317.php)
