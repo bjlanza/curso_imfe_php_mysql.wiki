@@ -3,6 +3,14 @@
 - [WebAssembly](https://webassembly.org/)
 - [Pyscript](https://pyscript.net/)
 - [Appian](https://appian.com/)
+- [TailWind CSS](https://tailwindcss.com/)
+
+## Laravel 
+
+- [https://laravel.com/docs/10.x](https://laravel.com/docs/10.x)
+- [https://bootcamp.laravel.com/](https://bootcamp.laravel.com/)
+- [https://github.com/chiraggude/awesome-laravel](https://github.com/chiraggude/awesome-laravel)
+- [https://github.com/LaravelDaily/laravel-tips](https://github.com/LaravelDaily/laravel-tips)
 
 ## IAs - Conversacionales - Generativas
 
