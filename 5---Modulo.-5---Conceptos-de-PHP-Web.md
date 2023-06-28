@@ -15,3 +15,19 @@ PHP tiene varios superglobales incorporados que se utilizan para acceder a infor
 - `$_ENV`: Contiene variables de entorno definidas en el sistema operativo.
 
 Estos superglobales se utilizan ampliamente en el desarrollo web para obtener y manipular datos enviados por el cliente, almacenar información del usuario, trabajar con archivos y acceder a datos del servidor. Al utilizar los superglobales, puedes acceder fácilmente a la información necesaria sin tener que preocuparte por el ámbito o el contexto en el que te encuentres.
+
+## Recursos Educativos
+
+- [https://desarrolloweb.com/articulos/317.php](https://desarrolloweb.com/articulos/317.php)
+- [https://www.guru99.com/php-forms-handling.html](https://www.guru99.com/php-forms-handling.html)
+- [https://www.php.net/manual/es/reserved.variables.php](https://www.php.net/manual/es/reserved.variables.php)
+- [https://www.php.net/manual/es/language.variables.external.php](https://www.php.net/manual/es/language.variables.external.php)
+- [https://www.php.net/manual/es/tutorial.forms.php](https://www.php.net/manual/es/tutorial.forms.php)
+- [https://informaticapc.com/tutorial-php/formularios.php](https://informaticapc.com/tutorial-php/formularios.php)
+- [https://informaticapc.com/tutorial-php/cookies.php](https://informaticapc.com/tutorial-php/cookies.php)
+- [https://oregoom.com/php/formularios/](https://oregoom.com/php/formularios/)
+- [https://tutorialphp.net/procesado-de-formularios-con-php-7/recuperar-datos-en-metodos-get-y-post/](https://tutorialphp.net/procesado-de-formularios-con-php-7/recuperar-datos-en-metodos-get-y-post/)
+- [https://www.w3schools.com/pHP//php_forms.asp](https://www.w3schools.com/pHP//php_forms.asp)
+- [https://www.phptutorial.net/php-tutorial/php-form/](https://www.phptutorial.net/php-tutorial/php-form/)
+- [https://www.tutorialrepublic.com/php-tutorial/php-form-handling.php](https://www.tutorialrepublic.com/php-tutorial/php-form-handling.php)
+- [https://www.geeksforgeeks.org/php-superglobals/](https://www.geeksforgeeks.org/php-superglobals/)
