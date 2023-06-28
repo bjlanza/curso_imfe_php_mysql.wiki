@@ -44,11 +44,17 @@ Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, pued
 - [Azúcar Sintáctico - Wikipedia](https://es.wikipedia.org/wiki/Az%C3%BAcar_sint%C3%A1ctico)
 - [Carácter (Tipo de Dato)](https://es.wikipedia.org/wiki/Car%C3%A1cter_(tipo_de_dato))
 - [KISS - Principio](https://blog.gitnux.com/es/principio-kiss/)
+- [Hediondez de Código - Code Smells - Wikipedia](https://es.wikipedia.org/wiki/Hediondez_del_c%C3%B3digo)
 - [LAMP - Wikipedia](https://es.wikipedia.org/wiki/LAMP)
 - [MEAN Stack - Wikipedia](https://es.wikipedia.org/wiki/MEAN)
 - [Notación Hungara - Wikipedia](https://es.wikipedia.org/wiki/Notaci%C3%B3n_h%C3%BAngara)
+- [Retrollamada Callback - Wikipedia](https://es.wikipedia.org/wiki/Retrollamada_(inform%C3%A1tica))
 - [Script Informática - Wikipedia](https://es.wikipedia.org/wiki/Script)
 - [Scripts del Lado del Servidor - Wikipedia](https://es.wikipedia.org/wiki/Script_del_lado_del_servidor)
 - [Snippet - Wikipedia](https://es.wikipedia.org/wiki/Snippet)
 - [Tipado Pato - Wikipedia](https://es.wikipedia.org/wiki/Duck_typing)
 - [Vector (Array) - Wikipedia](https://es.wikipedia.org/wiki/Vector_(inform%C3%A1tica))
+
+## Enlaces de Interés
+- [https://www.phpsnippet.com/](https://www.phpsnippet.com/)
+
