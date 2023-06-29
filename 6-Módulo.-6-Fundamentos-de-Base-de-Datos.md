@@ -2,8 +2,25 @@
 
 ## Programas 
 
+### Diseño - ER
+
+- [https://app.diagrams.net/](https://app.diagrams.net/)
+- [https://www.lucidchart.com/pages/](https://www.lucidchart.com/pages/)
+- [https://sqliteonline.com/](https://sqliteonline.com/)
+- [https://dbdiagram.io/home](https://dbdiagram.io/home)
+- [https://www.quickdatabasediagrams.com/](https://www.quickdatabasediagrams.com/)
+
+### SQL
+
 - [https://www.heidisql.com/](https://www.heidisql.com/)
 - [https://dbeaver.io/](https://dbeaver.io/)
+- [https://www.mysql.com/products/workbench/](https://www.mysql.com/products/workbench/)
+- [http://www.squirrelsql.org/](http://www.squirrelsql.org/)
+
+### PostgreSQL
+
+[https://pgmodeler.io/](https://pgmodeler.io/)
+[https://www.pgadmin.org/](https://www.pgadmin.org/)
 
 ## Recursos Educativos
 
