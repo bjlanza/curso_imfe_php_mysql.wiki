@@ -19,8 +19,8 @@
 
 ### PostgreSQL
 
-[https://pgmodeler.io/](https://pgmodeler.io/)
-[https://www.pgadmin.org/](https://www.pgadmin.org/)
+- [https://pgmodeler.io/](https://pgmodeler.io/)
+- [https://www.pgadmin.org/](https://www.pgadmin.org/)
 
 ## Recursos Educativos
 
