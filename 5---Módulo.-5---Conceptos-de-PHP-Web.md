@@ -146,6 +146,152 @@ Ejemplo de uso con `http://localhost/php/get.php?nombre=Malaga`
 </html>
 
 ```
+### Formulario Emilio
+
+`formulario.html`
+
+``` html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <h1
+      style="
+        text-align: center;
+        background-color: cadetblue;
+        margin: 0;
+        padding: 20px;
+      "
+    >
+      Formulario
+    </h1>
+    <title>Formulario Emilio</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <div class="container" style="background-color: #f5f5f5; padding: 20px">
+      <form action="procesamientoform.php" method="POST" class="form-group">
+        <div class="row justify-content-center">
+          <div class="col-md-3">
+            <label for="Nombre">Nombre:</label>
+            <input type="text" class="form-control" name="nombre" />
+          </div>
+        </div>
+
+        <br /><br />
+
+        <div class="row justify-content-center">
+          <div class="col-md-3">
+            <label for="Apellido">Apellido:</label>
+            <input type="text" class="form-control" name="apellido" />
+          </div>
+        </div>
+
+        <br /><br />
+
+        <div class="row justify-content-center">
+          <div class="col-md-3">
+            <label for="Correo">Correo Electrónico:</label>
+            <input type="text" class="form-control" name="correo" />
+          </div>
+        </div>
+
+        <br /><br />
+
+        <div class="row justify-content-center">
+          <div class="col-md-3">
+            <label for="Genero_literario">Género literario favorito:</label>
+            <select
+              id="Genero_literario"
+              class="form-control"
+              name="genero"
+              style="text-align: center"
+            >
+              <option value="" selected disabled>Seleccione un género</option>
+              <option value="Fantasía">Fantasía</option>
+              <option value="Terror">Terror</option>
+              <option value="Misterio">Misterio</option>
+              <option value="Ciencia Ficción">Ciencia Ficción</option>
+              <option value="Educativo">Educativo</option>
+              <option value="Poesía">Poesía</option>
+            </select>
+          </div>
+        </div>
+        <br />
+        <br />
+        <div class="row justify-content-center">
+          <div class="col-md-3">
+            <input
+              type="submit"
+              value="Enviar"
+              class="btn btn-secondary d-block mx-auto"
+            />
+          </div>
+        </div>
+      </form>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
+```
+`procesamientoform.php`
+
+
+``` php
+<!DOCTYPE html>
+<html>
+<head>
+<title>ProcesamientoForm</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+    />
+    <style>
+.container {
+    background-color: #f5f5f5;
+    padding: 50px;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+</style>
+</head>
+<body style="background-color: cadetblue  ">
+<div class="container">
+    
+    <?php
+    $nombre = $_POST["nombre"];
+    $apellido = $_POST["apellido"];
+    $correo = $_POST["correo"];
+    $genero = $_POST["genero"];
+    echo "Tu nombre es: $nombre <br>";
+    echo "Tu apellido es: $apellido <br>";
+    echo "Tu correo electrónico es: $correo <br>";
+    echo "Tu género literario favorito es: $genero <br>";
+?>
+
+Gracias, que tengas un buen día 
+
+
+</div>
+<script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script></body>
+</html>
+```
+
 ## Recursos Educativos
 
 - [https://desarrolloweb.com/articulos/317.php](https://desarrolloweb.com/articulos/317.php)
