@@ -1,6 +1,11 @@
 # Fundamentos de Base de Datos
 
-## Recuerdos Educativos
+## Programas 
+
+- [https://www.heidisql.com/](https://www.heidisql.com/)
+- [https://dbeaver.io/](https://dbeaver.io/)
+
+## Recursos Educativos
 
 - [https://desarrolloweb.com/manuales/manual-php.html#subtitle36](https://desarrolloweb.com/manuales/manual-php.html#subtitle36)
 - [https://www.w3schools.com/PHP/php_mysql_intro.asp](https://www.w3schools.com/PHP/php_mysql_intro.asp)
