@@ -31,3 +31,4 @@
 - [https://www.w3schools.com/sql/default.asp](https://www.w3schools.com/sql/default.asp)
 - [https://www.guru99.com/mysql-php-and-other-database-access-methods.html](https://www.guru99.com/mysql-php-and-other-database-access-methods.html)
 - [https://www.guru99.com/mysql-tutorial.html](https://www.guru99.com/mysql-tutorial.html)
+- [https://microsoft.github.io/sqlworkshops/](https://microsoft.github.io/sqlworkshops/)
