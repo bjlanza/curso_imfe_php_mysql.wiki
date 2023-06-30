@@ -1,3 +1,151 @@
+## Código
+
+`vehiculo.php`
+
+```php
+
+<?php
+
+// Interface
+
+interface Conducir {
+    public function acelerar($velocidad);
+    public function frenar($velocidad);
+}
+
+//Definición clase Vehiculo - Recordad Nombre de clases en mayúscula
+
+abstract class Vehiculo implements Conducir {
+
+    // Propiedades
+    protected $marca = null;
+    protected $potencia = null;
+    
+    // Constructor
+      public function __construct($marca, $potencia) {
+        $this->marca = $marca;
+        $this->potencia = $potencia;
+    }
+
+    // Getters y Setters
+
+    // Atributo Marca
+      public function getMarca() {
+        return $this->marca;
+    }
+
+     public function setMarca($marca) {
+        $this->marca = $marca;
+    }
+    
+    // Atributo Potencia
+
+     public function getPotencia() {
+        return $this->potencia;
+    }
+    
+     public function setPotencia($potencia) {
+        $this->potencia = $potencia;
+    }
+
+    // Métodos
+    abstract public function hacerSonido();
+    
+    protected function imprimirTexto($texto) {
+        echo $texto . "\n";
+    }
+
+    // Implementación Interface
+
+     public function acelerar($velocidad) {
+        $this->imprimirTexto("Acelerando a $velocidad km/h");
+    }
+    
+    public function frenar($velocidad) {
+        $this->imprimirTexto("Frenando a $velocidad km/h");
+    }
+
+}
+
+// Clases Derivadas
+
+class Moto extends Vehiculo {
+    public function caballito() {
+        // Método adicional de la clase Moto
+        echo "Haciendo el Caballito" . "\n";
+    }
+    
+    public function hacerSonido() {
+        $this->imprimirTexto("¡La moto está haciendo ruido!");
+    }
+}
+
+class Coche extends Vehiculo {
+    protected $numeroPuertas;
+    
+    public function __construct($marca, $potencia, $numeroPuertas) {
+        parent::__construct($marca, $potencia);
+        $this->numeroPuertas = $numeroPuertas;
+    }
+    
+    public function getNumeroPuertas() {
+        return $this->numeroPuertas;
+    }
+    
+    public function setNumeroPuertas($numeroPuertas) {
+        $this->numeroPuertas = $numeroPuertas;
+    }
+    
+    public function hacerSonido() {
+        $this->imprimirTexto("¡El coche está haciendo ruido!");
+    }
+}
+
+class Camion extends Vehiculo {
+    protected $carga;
+    
+    public function __construct($marca, $potencia, $carga) {
+        parent::__construct($marca, $potencia);
+        $this->carga = $carga;
+    }
+    
+    public function getCarga() {
+        return $this->carga;
+    }
+    
+    public function setCarga($carga) {
+        $this->carga = $carga;
+    }
+    
+    public function hacerSonido() {
+        $this->imprimirTexto("¡El camión está haciendo ruido!");
+    }
+}
+
+?>
+```
+
+`pruebas.php`
+```php
+<?php
+
+require_once 'vehiculo.php';
+
+// Crear objetos de cada clase hija
+$moto = new Moto("Honda", 100);
+$coche = new Coche("Toyota", 150, 4);
+$camion = new Camion("Volvo", 200, 5000);
+
+// Probar métodos implementados
+$moto->hacerSonido();
+$coche->hacerSonido();
+$camion->hacerSonido();
+
+$camion->frenar(120);
+
+?>
+
+```
 ## Recursos Educativos
 
 - [https://informaticapc.com/tutorial-php/clases-objetos-herencia.php](https://informaticapc.com/tutorial-php/clases-objetos-herencia.php)
