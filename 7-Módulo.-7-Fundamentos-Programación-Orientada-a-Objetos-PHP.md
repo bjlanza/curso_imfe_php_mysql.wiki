@@ -2,6 +2,11 @@
 
 ![image](https://github.com/bjlanza/curso_imfe_php_mysql/assets/4384524/c1b5f7f7-46b5-4535-a921-af509f9935da)
 
+## Sobrecarga
+
+- [https://desarrolloweb.com/articulos/sobrecarga-constructores-php.html](https://desarrolloweb.com/articulos/sobrecarga-constructores-php.html)
+- [https://barcelonageeks.com/como-implementar-la-sobrecarga-de-metodos-en-php/](https://barcelonageeks.com/como-implementar-la-sobrecarga-de-metodos-en-php/)
+
 
 ## Código
 
