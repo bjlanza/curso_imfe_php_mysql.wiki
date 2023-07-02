@@ -15,6 +15,8 @@
 - [https://bootcamp.laravel.com/](https://bootcamp.laravel.com/)
 - [https://github.com/chiraggude/awesome-laravel](https://github.com/chiraggude/awesome-laravel)
 - [https://github.com/LaravelDaily/laravel-tips](https://github.com/LaravelDaily/laravel-tips)
+- [https://laravel.com/docs/10.x/blade](https://laravel.com/docs/10.x/blade)
+- [https://www.youtube.com/watch?v=FICeQKghYTc](https://www.youtube.com/watch?v=FICeQKghYTc)
 
 ## IAs - Conversacionales - Generativas
 
@@ -54,9 +56,11 @@ Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, pued
 - [Algoritmo - Wikipedia](https://es.wikipedia.org/wiki/Algoritmo)
 - [ASCII - Wikipedia](https://es.wikipedia.org/wiki/ASCII)
 - [Azúcar Sintáctico - Wikipedia](https://es.wikipedia.org/wiki/Az%C3%BAcar_sint%C3%A1ctico)
+- [Base de Datos Relacional - Wikipedia](https://es.wikipedia.org/wiki/Base_de_datos_relacional)
 - [Carácter (Tipo de Dato)](https://es.wikipedia.org/wiki/Car%C3%A1cter_(tipo_de_dato))
 - [KISS - Principio](https://blog.gitnux.com/es/principio-kiss/)
 - [Hediondez de Código - Code Smells - Wikipedia](https://es.wikipedia.org/wiki/Hediondez_del_c%C3%B3digo)
+- [HTTP - Wikipedia](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto)
 - [Interfaz - Wikipedia](https://es.wikipedia.org/wiki/Interfaz)
 - [LAMP - Wikipedia](https://es.wikipedia.org/wiki/LAMP)
 - [MEAN Stack - Wikipedia](https://es.wikipedia.org/wiki/MEAN)
@@ -65,10 +69,15 @@ Para hacer un “fork” de un repositorio de GitHub en Visual Studio Code, pued
 - [Retrollamada Callback - Wikipedia](https://es.wikipedia.org/wiki/Retrollamada_(inform%C3%A1tica))
 - [Script Informática - Wikipedia](https://es.wikipedia.org/wiki/Script)
 - [Scripts del Lado del Servidor - Wikipedia](https://es.wikipedia.org/wiki/Script_del_lado_del_servidor)
+- [SQL - Wikipedia](https://es.wikipedia.org/wiki/SQL)
 - [Snippet - Wikipedia](https://es.wikipedia.org/wiki/Snippet)
 - [Tipado Pato - Wikipedia](https://es.wikipedia.org/wiki/Duck_typing)
 - [Vector (Array) - Wikipedia](https://es.wikipedia.org/wiki/Vector_(inform%C3%A1tica))
 
 ## Enlaces de Interés
 - [https://www.phpsnippet.com/](https://www.phpsnippet.com/)
+
+## Cursos
+- [https://www.youtube.com/watch?v=_rEj-RE8cLs&list=PLZ2ovOgdI-kUSqWuyoGJMZL6xldXw6hIg](https://www.youtube.com/watch?v=_rEj-RE8cLs&list=PLZ2ovOgdI-kUSqWuyoGJMZL6xldXw6hIg)
+
 
