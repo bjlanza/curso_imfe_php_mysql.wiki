@@ -1,5 +1,8 @@
 # Conceptos de PHP Web
 
+![image](https://github.com/bjlanza/curso_imfe_php_mysql/assets/4384524/c1b5f7f7-46b5-4535-a921-af509f9935da)
+
+
 ## Las superglobales
 Las superglobales en PHP son variables predefinidas que están disponibles en todos los ámbitos de un script PHP. Estas variables se denominan "superglobales" porque están siempre accesibles, sin importar el alcance o el contexto en el que se utilicen. Esto significa que se pueden acceder a ellas desde cualquier función, clase o archivo dentro de un script PHP sin tener que pasarlas como argumentos o utilizar la palabra clave `global`.  
 
