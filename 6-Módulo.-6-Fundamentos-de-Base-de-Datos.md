@@ -25,6 +25,10 @@
 - [https://pgmodeler.io/](https://pgmodeler.io/)
 - [https://www.pgadmin.org/](https://www.pgadmin.org/)
 
+## ORM
+
+- [https://openwebinars.net/blog/que-es-un-orm/](https://openwebinars.net/blog/que-es-un-orm/)
+
 ## Recursos Educativos
 
 - [https://desarrolloweb.com/manuales/manual-php.html#subtitle36](https://desarrolloweb.com/manuales/manual-php.html#subtitle36)
